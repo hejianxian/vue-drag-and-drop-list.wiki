@@ -20,7 +20,7 @@ Use the dnd-draggable directive to make your element draggable
 * `dnd-copied` Same as dnd-moved, just that it is called when the element was copied instead of moved.
 * `dnd-canceled` Callback that is invoked if the element was dragged, but the operation was canceled and the element was not dropped.
 * `dnd-dragstart` Callback that is invoked when the element was dragged.
-* `dnd-dragend` Callback that is invoked when the drag operation ended. Available local variables are `event` and `dropEffect`.
+* `dnd-dragend` Callback that is invoked when the drag operation ended.
 * `dnd-selected` Callback that is invoked when the element was clicked but not dragged.
 
 **CSS classes**
